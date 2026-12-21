@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OHCA Support</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: #0a1220;
+    color: #e8e4d9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 560px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .logo {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 4.5rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #d4af37;
+    text-shadow: 0 2px 12px rgba(212, 175, 55, 0.25);
+    margin-bottom: 0.4rem;
+  }
+
+  .bars {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 180px;
+    margin: 0 auto 2.5rem;
+  }
+
+  .bar {
+    height: 8px;
+    border-radius: 2px;
+  }
+
+  .bar-wood { background: #3e2f23; }
+  .bar-marble { background: #8a8a8a; }
+  .bar-silver { background: #c0c0c0; }
+  .bar-gold { background: #d4af37; }
+
+  h1 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    color: #f5f0e6;
+  }
+
+  p {
+    font-size: 1.05rem;
+    margin-bottom: 1.25rem;
+    color: #c8c3b8;
+  }
+
+  .email {
+    display: inline-block;
+    margin: 1.5rem 0 2rem;
+    padding: 0.9rem 1.6rem;
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 8px;
+    color: #d4af37;
+    font-size: 1.15rem;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+
+  .email:hover {
+    background: rgba(212, 175, 55, 0.2);
+  }
+
+  .footer {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #7a756c;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">OHCA</div>
+    <div class="bars">
+      <div class="bar bar-wood"></div>
+      <div class="bar bar-marble"></div>
+      <div class="bar bar-silver"></div>
+      <div class="bar bar-gold"></div>
+    </div>
+
+    <h1>Support</h1>
+
+    <p>OHCA is a simple quiz app about Christian history and theology.</p>
+    <p>If you have questions, find a bug, or need help, please email:</p>
+
+    <a class="email" href="mailto:lightlekcontent@gmail.com">lightlekcontent@gmail.com</a>
+
+    <p>We typically reply within a few days.</p>
+
+    <div class="footer">Thank you for using OHCA.</div>
+  </div>
+</body>
+</html>
